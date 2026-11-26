@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.small,
+.big {
+  color: white;
+  padding: 10px 15px;
+}
+
+/* Default: show BIG, hide SMALL */
+.small {
+  display: none;
+  background-color: #ff5033;
+  font-size: 18px;
+}
+
+.big {
+  display: inline-block;
+  background-color: #8cce00;
+  font-size: 40px;
+}
+
+/* Screens 600px and below: show SMALL, hide BIG */
+@media only screen and (max-width: 600px) {
+  .small {
+    display: inline-block;
+  }
+
+  .big {
+    display: none;
+  }
+}

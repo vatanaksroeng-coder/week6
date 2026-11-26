@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="#" method="post">
+    <h1> Register form  </h1>
+    <div class="field" >
+        <lable for="name" >Name</lable>
+            <input type="text" id="name" name="name" placeholder="Enter the full name"  required>
+    </div>
+    <div class="field">
+        <lable for="email">Email</lable>
+            <input type="email" id="email" name="email" placeholder="example@email.com" required>
+    </div>
+    <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+    </div>
+    <div class="field">
+        <lable for="age">Age</lable>
+            <input type="number" id="age" name="age" placeholder="Enter your age" required>
+    </div>
+    <div class="field">
+        <lable for="birthday">Birthday</lable>
+            <input type="date" id="birthday" name="birthday" required>
+    </div>
+    <div class="field inline">
+        <label>Gender</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <lable>male</lable>
+            <input type="radio" id="female" name="gender" value="female">
+            <lable>female</lable>
+    </div>
+    <div class="choice">
+        <lable for="country">country</lable>
+            <select id="country" name="country">
+                <option value="">select your country</option>
+                <option value="kh">cambodia</option>
+                <option value="vn">Vietnam</option>
+                <option value="us">United States</option>
+                <option value="us">English</option>
+                <option value="us">canada</option>
+                <option value="us">china</option>
+                <option value="us">korea</option>
+            </select>
+    </div>
+    <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
